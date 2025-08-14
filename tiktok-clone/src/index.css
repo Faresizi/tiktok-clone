@@ -1,0 +1,105 @@
+/* Reset default browser styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: black;
+  color: white;
+}
+
+/* Feed container */
+.feed {
+  height: 100vh;
+  overflow-y: scroll;
+  scroll-snap-type: y mandatory;
+}
+
+/* Each video card */
+.videoCard {
+  position: relative;
+   width: 100%;
+  height: 100%;
+  object-fit: cover;
+  scroll-snap-align: start;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Video itself */
+.videoCard video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Like/Dislike buttons */
+.videoActions {
+  position: absolute;
+  right: 20px;
+  bottom: 25%;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.videoActions button {
+  background: rgba(0, 0, 0, 0.6);
+  border: none;
+  color: white;
+  font-size: 20px;
+  padding: 8px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.videoActions button:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+/* Caption text */
+.videoCaption {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  font-size: 16px;
+  text-shadow: 1px 1px 4px black;
+}
+
+/* Login page */
+.login-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.login-container input {
+  padding: 10px;
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+.login-container button {
+  padding: 10px 20px;
+  font-size: 16px;
+  background: crimson;
+  border: none;
+  color: white;
+  cursor: pointer;
+  border-radius: 4px;
+};
+nav a {
+  color: white;
+  text-decoration: none;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
